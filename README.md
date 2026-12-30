@@ -27,6 +27,8 @@ npm run preview
 
 ## Local AI Backend (FastAPI)
 
+The scanner works locally without the API. To use the optional FastAPI service from the browser, CORS allows `http://127.0.0.1:8080` and `http://localhost:8080` by default. Set `CORS_ORIGINS` to a comma-separated list of trusted frontend origins when serving it elsewhere.
+
 We include a simple training pipeline and analysis API.
 
 ### Setup
